@@ -1,4 +1,8 @@
-# Follower_Language_Analyzer
+# Follower Language Analyzer
+
+![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/emmecola/follower-language-analyzer)
 
 The script detects the favorite language of your most active followers on **Mastodon** and **Bluesky**. A follower is considered as "active" if he/she posted on average 1 post/month in the last 6 months.
 
